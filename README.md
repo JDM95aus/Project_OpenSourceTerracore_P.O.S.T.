@@ -9,6 +9,21 @@ This project is my gift to humanity. You are free to use, study, and build upon 
 
 # Simplified introduction to the entire project [50 page booklet](https://github.com/JDM95aus/Project_OpenSourceTerracore_P.O.S.T./blob/main/SimpleBreakDown.md)
 
+### ⚛️ The Atomic Forge — Turning Dirt Into Gold, One Atom at a Time
+
+**What if the Philosopher's Stone was real — and it was open source?**
+
+The Atomic Forge is a modular, self-replicating swarm of atomic-scale assemblers. Each tile traps a single atom with laser light, guided by its own onboard AI. Stack a billion of them together and you don't just build objects — you build them **atom by atom**, from any element on the periodic table, using nothing but common soil and energy as feedstock.
+
+Turn lead into gold. Print tungsten carbide drill bits from dirt. Manufacture single-crystal turbine blades no factory on Earth can produce. Then teach the forge to **build copies of itself** — and watch it grow from a seed into an industry.
+
+This is the technology that ends material scarcity. Not by mining more. By making matter itself a choice.
+
+> *"The alchemists sought the Philosopher's Stone for centuries. They were looking for a chemical solution to a nuclear problem. The Atomic Forge is the answer they never found — realised not as magic, but as open-source engineering."*
+
+📄 **[Read the full prior art disclosure — Atomic Forge System](FutureTech/AFS.md)**
+*Base architecture · Universal Material Printing · Lead-to-Gold Efficiency Optimisation*
+
 ## Sovereign Space Law Status
 This project operates under the protection of the 1967 Outer Space Treaty. 
 See: https://opensourceterracore.org/SSL.php
