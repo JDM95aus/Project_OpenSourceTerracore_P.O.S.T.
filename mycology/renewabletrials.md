@@ -1,5 +1,4 @@
 The Endless Cycle: Nutrient & Resource Management
-You're right, simply injecting nutrients isn't sustainable. To create an endless cycle, we must find a way for the system to source its own nutrients. This is the ultimate engineering challenge.
 
 Primary Nutrient Source: The Mk2's primary nutrients come from its mushroom life-cycle. The fungal biomass is a rich source of protein, carbohydrates, and fats. The closed-loop system will recycle all of the organism's waste, dead spores, and harvested mushroom tissue back into the substrate, where it is broken down by the mycelium. This creates a powerful, natural recycling process that provides most of the needed ingredients.
 
