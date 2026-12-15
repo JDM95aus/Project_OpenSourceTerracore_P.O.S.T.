@@ -1,5 +1,8 @@
 ### *as of Oct 2025 we will only accept contributions via email due to security reasons*
 
+## Verified Contributors: 
+All contributions must come from maintainer-verified contributors. Verification is handled privately between the maintainer and the contributor. Unverified PRs may be closed without review.
+
 ## Why Contribute? Your Impact Beyond Code
 
 You might be wondering what's in it for you, or if your effort will truly make a difference. This project is more than a piece of technology; it's a statement about the future we want to build.
